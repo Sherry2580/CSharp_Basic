@@ -23,6 +23,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "老鼠走迷宮-沿牆法",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "老鼠走迷宮-普萊吉", "老鼠走迷宮-普萊吉\老鼠走迷宮-普萊吉.csproj", "{87E21B46-B619-4F47-8772-CA27F68E41E9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "老鼠走迷宮-特雷莫", "老鼠走迷宮-特雷莫\老鼠走迷宮-特雷莫.csproj", "{B7C810ED-4464-47BD-8160-C1F83C208054}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "迷宮生成", "迷宮生成\迷宮生成.csproj", "{2591D731-0F07-4DB7-9B35-722837182619}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +73,14 @@ Global
 		{87E21B46-B619-4F47-8772-CA27F68E41E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{87E21B46-B619-4F47-8772-CA27F68E41E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{87E21B46-B619-4F47-8772-CA27F68E41E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7C810ED-4464-47BD-8160-C1F83C208054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7C810ED-4464-47BD-8160-C1F83C208054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7C810ED-4464-47BD-8160-C1F83C208054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7C810ED-4464-47BD-8160-C1F83C208054}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2591D731-0F07-4DB7-9B35-722837182619}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2591D731-0F07-4DB7-9B35-722837182619}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2591D731-0F07-4DB7-9B35-722837182619}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2591D731-0F07-4DB7-9B35-722837182619}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
